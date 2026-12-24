@@ -32,7 +32,7 @@ I turn ambiguous technical requirements into reproducible tasks, reference solut
 
 <div align="center">
 
-[![Arabic AI Toolkit](https://github-readme-stats.vercel.app/api/pin/?username=khaledmohammed9988&repo=arabic-ai-toolkit&theme=github_dark&hide_border=true)](https://github.com/khaledmohammed9988/arabic-ai-toolkit)
+[![Arabic AI Toolkit](https://github-readme-stats.vercel.app/api/pin/?username=khaledmohammed9988&repo=arabic-ai-toolkit-sample&theme=github_dark&hide_border=true)](https://github.com/khaledmohammed9988/arabic-ai-toolkit-sample)
 [![Aerodynamic Analysis Workflow](https://github-readme-stats.vercel.app/api/pin/?username=khaledmohammed9988&repo=aerodynamic-analysis-workflow&theme=github_dark&hide_border=true)](https://github.com/khaledmohammed9988/aerodynamic-analysis-workflow)
 [![Arabic Evaluation Benchmark](https://github-readme-stats.vercel.app/api/pin/?username=khaledmohammed9988&repo=arabic-ai-evaluation-benchmark&theme=github_dark&hide_border=true)](https://github.com/khaledmohammed9988/arabic-ai-evaluation-benchmark)
 
