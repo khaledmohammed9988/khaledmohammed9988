@@ -26,7 +26,9 @@ I turn ambiguous technical requirements into reproducible tasks, reference solut
 |---|---|
 | **AI evaluation** | Benchmark authoring, reference solutions, test harnesses, grading rubrics, model-output review, and failure analysis |
 | **Scientific computing** | Numerical validation, data processing, reproducible experiments, convergence checks, and technical reporting |
-| **Engineering software** | Python/C++ development, QA automation, GIS, geophysics, and computational aerodynamics |
+| **GIS and remote sensing** | Raster and vector preparation, coordinate systems, land-cover classification, and thematic maps |
+| **Data automation** | Cleaning, reconciling, and reporting on Excel and database data with Python and SQL |
+| **Engineering software** | Python/C++ development, QA automation, geophysics, and computational aerodynamics |
 
 ## Selected work
 
