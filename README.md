@@ -35,6 +35,8 @@ I turn ambiguous technical requirements into reproducible tasks, reference solut
 [![Arabic AI Toolkit](https://github-readme-stats.vercel.app/api/pin/?username=khaledmohammed9988&repo=arabic-ai-toolkit-sample&theme=github_dark&hide_border=true)](https://github.com/khaledmohammed9988/arabic-ai-toolkit-sample)
 [![Aerodynamic Analysis Workflow](https://github-readme-stats.vercel.app/api/pin/?username=khaledmohammed9988&repo=aerodynamic-analysis-workflow&theme=github_dark&hide_border=true)](https://github.com/khaledmohammed9988/aerodynamic-analysis-workflow)
 [![Arabic Evaluation Benchmark](https://github-readme-stats.vercel.app/api/pin/?username=khaledmohammed9988&repo=arabic-ai-evaluation-benchmark&theme=github_dark&hide_border=true)](https://github.com/khaledmohammed9988/arabic-ai-evaluation-benchmark)
+[![Land Cover Around Assiut](https://github-readme-stats.vercel.app/api/pin/?username=khaledmohammed9988&repo=gis-landcover-sample&theme=github_dark&hide_border=true)](https://github.com/khaledmohammed9988/gis-landcover-sample)
+[![Excel Payment Reconciliation](https://github-readme-stats.vercel.app/api/pin/?username=khaledmohammed9988&repo=excel-payment-reconciliation&theme=github_dark&hide_border=true)](https://github.com/khaledmohammed9988/excel-payment-reconciliation)
 
 [**Open the interactive Arabic evaluation demo →**](https://huggingface.co/spaces/Khaled9988/arabic-ai-evaluation-toolkit)
 
